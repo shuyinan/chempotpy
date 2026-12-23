@@ -845,7 +845,11 @@ def manual():
     350. M2.  N2O_11_1App_2025:   11-state,     singlet, A'' symmetry, P/G
     349. A1.  N2O_13_1Ap_AE_2025: 13-state,     singlet, A' symmetry,  P/G
     351. A2.  N2O_11_1App_AE_2025:11-state,     singlet, A'' symmetry, P/G
-
+    356. M1.  N2O_13_1Ap_2026:    13-state,     singlet, A' symmetry,  P/G
+    357. M2.  N2O_11_1App_2026:   11-state,     singlet, A'' symmetry, P/G
+    358. A1.  N2O_13_1Ap_AE_2026: 13-state,     singlet, A' symmetry,  P/G
+    359. A2.  N2O_11_1App_AE_2026:11-state,     singlet, A'' symmetry, P/G
+ 
     N2O2:
     246. Z1.  N2O2_3A_ZV:        single-state, triplet, P/G
     247. S1.  N2O2_3A_PIP:       single-state, triplet, P/G
@@ -994,7 +998,7 @@ def manual():
     340. S1.  C2N_PIPNN_Ap:     single-state, P
     341. S1.  C2N_PIPNN_App:    single-state, P
 
-    Total Number of Surfaces [last index]: 355
+    Total Number of Surfaces [last index]: 359
 
     """)
 
@@ -1087,7 +1091,8 @@ multi_state_list=['C6H5SH_APRP_DPEM', 'PHOH_APRP_DPEM', 'C7H8S_APRP_DPEM', 'C7H8
 'MCHTL_LEPS_ModelSurface_DPEM', 'MXHWL_LEPS_ModelSurface_DPEM', 'MXHSL_LEPS_ModelSurface_DPEM',
 'MXHSB_LEPS_ModelSurface_DPEM', 'YRH_LEPS_ModelSurface_DPEM', 'O3_14_3Ap_2023a_DPEM', 'O3_6_5Ap_2023a_DPEM',
 'O3_14_3Ap_2024_DPEM', 'N2O_13_1Ap_2025', 'N2O_11_1App_2025', 'N2O_13_1Ap_AE_2025', 'N2O_11_1App_AE_2025',
-'O3_16_3App_2026', 'O3_16_3App_AE_2026']
+'O3_16_3App_2026', 'O3_16_3App_AE_2026', 'N2O_13_1Ap_2026', 'N2O_11_1App_2026', 'N2O_13_1Ap_AE_2026', 
+'N2O_11_1App_AE_2026',]
 
 
 parent_path=get_script_dir()

@@ -25,11 +25,13 @@ def intro():
     M1. N2O_13_1Ap_2025      multi-state surface of N2O, singlet, A' symmetry 1-13 state,         P/G
     M2. N2O_11_1App_2025     multi-state surface of N2O, singlet, A'' symmetry 1-11 state,        P/G
     M3. N2O_13_1Ap_2026      multi-state surface of N2O, singlet, A' symmetry 1-13 state,         P/G
+    M4. N2O_11_1App_2026     multi-state surface of N2O, singlet, A'' symmetry 1-11 state,        P/G
 
     Used for Asymptotically Extended Dynamics:
     A1. N2O_13_1Ap_AE_2025   multi-state surface of N2O, singlet, A' symmetry 1-13 state,         P/G       
     A2. N2O_11_1App_AE_2025  multi-state surface of N2O, singlet, A'' symmetry 1-11 state,        P/G
     A3. N2O_13_1Ap_AE_2026   multi-state surface of N2O, singlet, A' symmetry 1-13 state,         P/G 
+    A4. N2O_11_1App_AE_2026  multi-state surface of N2O, singlet, A'' symmetry 1-11 state,        P/G
 
         """)
 
@@ -93,9 +95,19 @@ def intro_detail():
                                   "Automated Learning of a Dense Manifold of Electronic States
                                   and Electronic Energy Transfer and Reactions in Singlet O
                                   O Collisions with N2",
-                                  Research, 9, 0992 (2026).
+                                  Research 9, 0992 (2026).
     ============================================================================================
     2.  N2O_11_1App_2025:    multi-state surface of N2O, singlet, A'' symmetry 1-11 state,
+                             availability: potential energy, gradient,
+                             functional form: PM-CDNN
+                             corresponding surface in POTLIB: N/A
+                             ref: Q. Meng, Y. Shu, Z. Varga, D. Zhang, D. G. Truhlar,
+                                  "Dynamics of Electronically Inelastic and Reactive Collisions 
+                                  of O(1D) with N2 Based on Machine-Learned Coupled Potential 
+                                  Energy Surfaces",
+                                  J. Chem. Theory Comput. 10 4908 (2026)
+    ============================================================================================
+    3.  N2O_13_1Ap_2026:     multi-state surface of N2O, singlet, A' symmetry 1-13 state,
                              availability: potential energy, gradient,
                              functional form: PM-CDNN
                              corresponding surface in POTLIB: N/A
@@ -103,20 +115,59 @@ def intro_detail():
                                   "Automated Learning of a Dense Manifold of Electronic States
                                   and Electronic Energy Transfer and Reactions in Singlet O
                                   O Collisions with N2",
-                                  Research, 9, 0992 (2026).
+                                  Research 9, 0992 (2026).
+    ============================================================================================
+    4.  N2O_11_1App_2026:    multi-state surface of N2O, singlet, A'' symmetry 1-11 state,
+                             availability: potential energy, gradient,
+                             functional form: PM-CDNN
+                             corresponding surface in POTLIB: N/A
+                             ref: Q. Meng, Y. Shu, Z. Varga, D. Zhang, D. G. Truhlar,
+                                  "Dynamics of Electronically Inelastic and Reactive Collisions
+                                  of O(1D) with N2 Based on Machine-Learned Coupled Potential
+                                  Energy Surfaces",
+                                  J. Chem. Theory Comput. 10 4908 (2026)
+
 
     Used for Asymptotically Extended Dynamics:
     1. N2O_13_1Ap_AE_2025:   multi-state surface of N2O, singlet, A' symmetry 1-13 state,
                              availability: potential energy, gradient,
                              functional form: PM-CDNN
                              corresponding surface in POTLIB: N/A
-                             ref:
+                             ref: Q. Meng, Y. Shu, Z. Varga, D. Zhang, D. G. Truhlar,
+                                  "Automated Learning of a Dense Manifold of Electronic States
+                                  and Electronic Energy Transfer and Reactions in Singlet O
+                                  O Collisions with N2",
+                                  Research 9, 0992 (2026).
     ============================================================================================
     2. N2O_11_1App_AE_2025:  multi-state surface of N2O, singlet, A'' symmetry 1-11 state,
                              availability: potential energy, gradient,
                              functional form: PM-CDNN
                              corresponding surface in POTLIB: N/A
-                             ref:
+                             ref: Q. Meng, Y. Shu, Z. Varga, D. Zhang, D. G. Truhlar,
+                                  "Dynamics of Electronically Inelastic and Reactive Collisions 
+                                  of O(1D) with N2 Based on Machine-Learned Coupled Potential 
+                                  Energy Surfaces",
+                                  J. Chem. Theory Comput. 10 4908 (2026)
+    ============================================================================================
+    3. N2O_13_1Ap_AE_2026:   multi-state surface of N2O, singlet, A' symmetry 1-13 state,
+                             availability: potential energy, gradient,
+                             functional form: PM-CDNN
+                             corresponding surface in POTLIB: N/A
+                             ref: Q. Meng, Y. Shu, Z. Varga, D. Zhang, D. G. Truhlar,
+                                  "Automated Learning of a Dense Manifold of Electronic States
+                                  and Electronic Energy Transfer and Reactions in Singlet O
+                                  O Collisions with N2",
+                                  Research 9, 0992 (2026).
+    ============================================================================================
+    4. N2O_11_1App_AE_2026:  multi-state surface of N2O, singlet, A'' symmetry 1-11 state,
+                             availability: potential energy, gradient,
+                             functional form: PM-CDNN
+                             corresponding surface in POTLIB: N/A
+                             ref: Q. Meng, Y. Shu, Z. Varga, D. Zhang, D. G. Truhlar,
+                                  "Dynamics of Electronically Inelastic and Reactive Collisions 
+                                  of O(1D) with N2 Based on Machine-Learned Coupled Potential 
+                                  Energy Surfaces",
+                                  J. Chem. Theory Comput. 10 4908 (2026)
 
         """)
 
