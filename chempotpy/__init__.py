@@ -235,7 +235,7 @@ def manual():
           NaH2_LEPS_5F_1992
     NH3: NH3_GEN_FFW1_2006, NH3_GEN_FFW2_2007
     N2O: N2O_13_1Ap_2025, N2O_13_1Ap_AE_2025, N2O_11_1App_2025, 
-         N2O_11_1App_AE_2025
+         N2O_11_1App_AE_2025, N2O_13_1Ap_2026, N2O_13_1Ap_AE_2026
     O3: O3_14_3Ap_2022, O3_14_3Ap_2023, O3_6_5Ap_2023, O3_14_3Ap_2023a, 
         O3_6_5Ap_2023a, O3_14_3Ap_2024, O3_16_3App_2026, O3_16_3App_AE_2026,
         O3_6_5App_2026, O3_6_5App_AE_2026
@@ -846,9 +846,7 @@ def manual():
     349. A1.  N2O_13_1Ap_AE_2025: 13-state,     singlet, A' symmetry,  P/G
     351. A2.  N2O_11_1App_AE_2025:11-state,     singlet, A'' symmetry, P/G
     356. M1.  N2O_13_1Ap_2026:    13-state,     singlet, A' symmetry,  P/G
-    357. M2.  N2O_11_1App_2026:   11-state,     singlet, A'' symmetry, P/G
-    358. A1.  N2O_13_1Ap_AE_2026: 13-state,     singlet, A' symmetry,  P/G
-    359. A2.  N2O_11_1App_AE_2026:11-state,     singlet, A'' symmetry, P/G
+    357. A1.  N2O_13_1Ap_AE_2026: 13-state,     singlet, A' symmetry,  P/G
  
     N2O2:
     246. Z1.  N2O2_3A_ZV:        single-state, triplet, P/G
@@ -998,7 +996,7 @@ def manual():
     340. S1.  C2N_PIPNN_Ap:     single-state, P
     341. S1.  C2N_PIPNN_App:    single-state, P
 
-    Total Number of Surfaces [last index]: 359
+    Total Number of Surfaces [last index]: 357
 
     """)
 
@@ -1091,8 +1089,7 @@ multi_state_list=['C6H5SH_APRP_DPEM', 'PHOH_APRP_DPEM', 'C7H8S_APRP_DPEM', 'C7H8
 'MCHTL_LEPS_ModelSurface_DPEM', 'MXHWL_LEPS_ModelSurface_DPEM', 'MXHSL_LEPS_ModelSurface_DPEM',
 'MXHSB_LEPS_ModelSurface_DPEM', 'YRH_LEPS_ModelSurface_DPEM', 'O3_14_3Ap_2023a_DPEM', 'O3_6_5Ap_2023a_DPEM',
 'O3_14_3Ap_2024_DPEM', 'N2O_13_1Ap_2025', 'N2O_11_1App_2025', 'N2O_13_1Ap_AE_2025', 'N2O_11_1App_AE_2025',
-'O3_16_3App_2026', 'O3_16_3App_AE_2026', 'N2O_13_1Ap_2026', 'N2O_11_1App_2026', 'N2O_13_1Ap_AE_2026', 
-'N2O_11_1App_AE_2026',]
+'O3_16_3App_2026', 'O3_16_3App_AE_2026', 'N2O_13_1Ap_2026', 'N2O_13_1Ap_AE_2026']
 
 
 parent_path=get_script_dir()

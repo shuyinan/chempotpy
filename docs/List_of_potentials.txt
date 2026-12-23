@@ -399,9 +399,7 @@
     349. A1.  N2O_13_1Ap_AE_2025: 13-state,     singlet, A' symmetry,  P/G
     351. A2.  N2O_11_1App_AE_2025:11-state,     singlet, A'' symmetry, P/G
     356. M1.  N2O_13_1Ap_2026:    13-state,     singlet, A' symmetry,  P/G
-    357. M2.  N2O_11_1App_2026:   11-state,     singlet, A'' symmetry, P/G
-    358. A1.  N2O_13_1Ap_AE_2026: 13-state,     singlet, A' symmetry,  P/G
-    359. A2.  N2O_11_1App_AE_2026:11-state,     singlet, A'' symmetry, P/G
+    357. A1.  N2O_13_1Ap_AE_2026: 13-state,     singlet, A' symmetry,  P/G
 
     N2O2:
     246. Z1.  N2O2_3A_ZV:        single-state, triplet, P/G
@@ -551,4 +549,4 @@
     340. S1.  C2N_PIPNN_Ap:     single-state, P
     341. S1.  C2N_PIPNN_App:    single-state, P
 
-    Total Number of Surfaces [last index]: 359
+    Total Number of Surfaces [last index]: 357
